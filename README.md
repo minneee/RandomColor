@@ -1,10 +1,3 @@
-//
-//  README.md
-//  RandomColor
-//
-//  Created by 김민희 on 8/4/25.
-//
-
 # RandomColor
 
 버튼을 눌러서 배경 색을 랜덤으로 변경하고, label을 통해서 변경된 색을 보여줍니다.
