@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F2FB5A502E40968E005A5D05 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = F2FB5A4F2E409683005A5D05 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		F2FB5A2D2E407B6E005A5D05 /* RandomColor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RandomColor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2FB5A2D2E407B6E005A5D05 /* RandomColor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = RandomColor.app; path = "/Users/minhee/Code/nbc_PreCamp/RandomColor/build/Debug-iphoneos/RandomColor.app"; sourceTree = "<absolute>"; };
+		F2FB5A4F2E409683005A5D05 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -46,16 +51,8 @@
 			isa = PBXGroup;
 			children = (
 				F2FB5A2F2E407B6E005A5D05 /* RandomColor */,
-				F2FB5A2E2E407B6E005A5D05 /* Products */,
+				F2FB5A4F2E409683005A5D05 /* README.md */,
 			);
-			sourceTree = "<group>";
-		};
-		F2FB5A2E2E407B6E005A5D05 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				F2FB5A2D2E407B6E005A5D05 /* RandomColor.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -108,7 +105,7 @@
 			mainGroup = F2FB5A242E407B6E005A5D05;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = F2FB5A2E2E407B6E005A5D05 /* Products */;
+			productRefGroup = F2FB5A242E407B6E005A5D05;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -132,6 +129,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F2FB5A502E40968E005A5D05 /* README.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
